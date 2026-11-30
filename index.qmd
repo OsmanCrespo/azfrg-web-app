@@ -23,7 +23,7 @@ resources:
 ```{=html}
 <nav class="home-links" aria-label="Explorar o portal">
   <a class="home-link" href="map.html">
-    <img src="images/cards/maps2.png" alt="Explorador de Mapas">
+    <img src="images/cards/maps.png" alt="Explorador de Mapas">
     <span class="home-link-title">Explorador de Mapas</span>
     <span>Explore a informação espacial sobre as pescas.</span>
   </a>
@@ -38,6 +38,7 @@ resources:
     <span>Consulte dados e gráficos sobre as pescas.</span>
     </a>
   <a class="home-link" href="publications.html">
+    <img src="images/cards/pub2.png" alt="">
     <span class="home-link-title">Publicações</span>
     <span>Encontre artigos e relatórios publicados.</span>
     </a>
