@@ -113,7 +113,7 @@ body:has(.home-hero) #quarto-header.headroom {
 .team-intro-translation { font-size: 0.95rem; color: #48606b; }
 .team-intro p:last-child { margin-bottom: 0; }
 .navbar.home-navbar-top {
-  background-image: linear-gradient(rgba(5, 35, 51, 0.78), rgba(5, 35, 51, 0.78)), var(--home-header-image);
+  background-image: linear-gradient(100deg, rgba(5, 35, 51, 0.88), rgba(11, 79, 108, 0.55) 60%, rgba(1, 186, 239, 0.25)), var(--home-header-image);
   background-position: center;
   background-size: cover;
 }
@@ -252,4 +252,22 @@ body:has(.inicio-mar) > footer.footer {
 @media (max-width: 800px) {
   .projects-layout { grid-template-columns: 1fr; }
   .projects-side { display: none; }
+}
+
+/* Navbar: gradiente oceânico da paleta, com deslocamento lento de cores */
+.navbar:not(.home-navbar-top) {
+  background-image: linear-gradient(110deg, #052333, #0b4f6c, #0e86a8, #0b4f6c, #052333);
+  background-size: 300% 100%;
+  animation: navbar-fade 18s ease-in-out infinite alternate;
+  box-shadow: 0 2px 14px rgba(5, 35, 51, 0.25);
+  border-bottom: 2px solid rgba(1, 186, 239, 0.55);
+}
+@keyframes navbar-fade {
+  from { background-position: 0% 50%; }
+  to { background-position: 100% 50%; }
+}
+.navbar .nav-link { transition: color 0.2s, background-color 0.2s; border-radius: 8px; }
+.navbar .nav-link:hover, .navbar .nav-link.active { background: rgba(255, 255, 255, 0.14); }
+@media (prefers-reduced-motion: reduce) {
+  .navbar:not(.home-navbar-top) { animation: none; }
 }
