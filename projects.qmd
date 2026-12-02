@@ -1,6 +1,15 @@
 ---
 title: "Projectos"
+page-layout: full
 ---
+
+::: {.projects-layout}
+
+::: {.projects-side}
+![](images/transferir.jpg){.projects-side-img fig-alt=""}
+:::
+
+::: {.projects-body}
 
 Projetos em andamento: 
 
@@ -18,3 +27,7 @@ Projetos em andamento:
 
 
 ## COLAPA 3D
+
+:::
+
+:::
