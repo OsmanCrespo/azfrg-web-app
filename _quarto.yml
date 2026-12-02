@@ -11,12 +11,12 @@ website:
     right:
       - href: index.qmd
         text: Início
-      - href: map.qmd
-        text: Explorador de Mapas
       - href: species/index.qmd
         text: Espécies
       - href: fisheries.qmd
         text: Dados das Pescas
+      - href: map.qmd
+        text: Explorador de Mapas
       - href: publications.qmd
         text: Publicações
       - href: projects.qmd
