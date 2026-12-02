@@ -22,13 +22,8 @@ resources:
 
 ```{=html}
 <nav class="home-links" aria-label="Explorar o portal">
-  <a class="home-link" href="map.html">
-    <img src="images/cards/maps.png" alt="Explorador de Mapas">
-    <span class="home-link-title">Explorador de Mapas</span>
-    <span>Explore a informação espacial sobre as pescas.</span>
-  </a>
   <a class="home-link" href="species/index.html">
-    <img src="images/cards/species.png" alt="">
+    <img src="images/cards/proj.jpg" alt="">
     <span class="home-link-title">Espécies</span>
     <span>Conheça as espécies estudadas e a sua biologia.</span>
   </a>
@@ -37,12 +32,18 @@ resources:
     <span class="home-link-title">Dados das Pescas</span>
     <span>Consulte dados e gráficos sobre as pescas.</span>
     </a>
+  <a class="home-link" href="map.html">
+    <img src="images/cards/maps3.png" alt="Explorador de Mapas">
+    <span class="home-link-title">Explorador de Mapas</span>
+    <span>Explore a informação espacial sobre as pescas.</span>
+  </a>
   <a class="home-link" href="publications.html">
     <img src="images/cards/pub2.png" alt="">
     <span class="home-link-title">Publicações</span>
     <span>Encontre artigos e relatórios publicados.</span>
     </a>
   <a class="home-link" href="projects.html">
+    <img src="images/cards/species.png" alt="">
     <span class="home-link-title">Projectos</span>
     <span>Descubra os projectos da equipa.</span>
     </a>
@@ -57,10 +58,10 @@ resources:
   <div>
     <h3>Azores Fisheries Research Group — AzFRG</h3>
     <p class="team-intro-translation">Grupo de Investigação das Pescas dos Açores</p>
-    <p>Universidade dos Açores · Instituto OKEANOS</p>
-    <p>Morada: <em>a preencher</em></p>
-    <p>O AzFRG é uma equipa de investigação baseada na Universidade dos Açores, que trabalha em colaboração com o Instituto OKEANOS. Liderada pelo Prof. Doutor Régis Santos, a equipa reúne investigadores, estudantes e técnicos dedicados ao estudo das pescas e da biologia dos recursos marinhos da região.</p>
-    <p>O seu trabalho aborda a biologia das espécies, os impactos da pesca e o estado dos recursos marinhos explorados nos Açores.</p>
+    <p>Universidade dos Açores · OKEANOS - Instituto de Investigação em Ciências do Mar </p>
+    <p>Rua Prof. Doutor Frederico Machado, 9901-862 Horta, Açores</p>
+    <p>O AzFRG é uma equipa de investigação em pescas da Universidade dos Açores. Liderada pelo Prof. Doutor Régis Santos, a equipa reúne investigadores, estudantes e técnicos dedicados ao estudo das pescas e da biologia dos recursos marinhos da região.</p>
+    <p>O nosso trabalho aborda a biologia das espécies, os impactos da pesca e o estado dos recursos marinhos explorados nos Açores.</p>
   </div>
 </div>
 ```
@@ -150,13 +151,20 @@ resources:
 </div>
 ```
 
-### Notícias
+### Redes Sociais 
+Siga-nos nas nossas redes sociais para se manter atualizado com as últimas novidades e atividades do nosso grupo.
+<br>
+<a href="https://www.instagram.com/azoresfisheries" target="_blank">Instagram</a> 
+<img src="images/ig.png" alt="Instagram icon" style="width: 16px; height: 16px;"> |
+<a href="https://www.facebook.com/azoresfisheries" target="_blank">Facebook</a> 
+<img src="images/fb.png" alt="Facebook icon" style="width: 16px; height: 16px;">
 
-- *(Data)* — Título da notícia. *(Por escrever.)*
+
+
 
 ```{=html}
 <div class="inicio-mar" aria-hidden="true">
-  <img src="images/OC_edited.png" alt="">
+  <img src="images/matt.jpg" alt="">
 </div>
 <script>
 (() => {
